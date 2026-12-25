@@ -1,0 +1,38 @@
+/* Restore the five-panel hover gallery; styles remain scoped to life stories. */
+#stories{padding-top:clamp(64px,9vh,110px)}
+#stories .work-heading{margin-bottom:44px}
+#stories .story-exhibit{display:flex;gap:20px;align-items:flex-start}
+#stories .story-card{flex:1;min-width:0;transition:flex .6s cubic-bezier(.38,.005,.215,1)}
+#stories .story-photo{position:relative;display:block;width:100%;height:65svh;min-height:350px;padding:0;overflow:hidden;background:#171717;text-align:left;color:#fff}
+#stories .story-photo>img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.38,.005,.215,1)}
+#stories .story-caption{padding-top:14px;min-height:88px}
+#stories .story-caption h3{font-size:17px;line-height:1.5;font-weight:400;color:#fff}
+#stories .story-caption p{font-size:14px;line-height:1.7;color:#bbb;margin-top:7px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#stories .story-contact{display:flex;align-items:center;justify-content:space-between;gap:32px;margin-top:80px;padding:44px 0 80px;border-top:1px solid #ffffff38;scroll-margin-top:85px}
+#stories .story-contact p{font-size:clamp(28px,3.1vw,48px);line-height:1.4;letter-spacing:-.035em}
+.js-motion #stories .story-photo>img{transform:translateY(12px) scale(1.07)}
+.js-motion #stories .story-photo.is-revealed>img{transform:none}
+@media(hover:hover) and (min-width:700px) {
+  #stories .story-exhibit:has(.story-card:hover) .story-card:not(:hover){flex:.55}
+  #stories .story-card:hover,#stories .story-card:has(:focus-visible){flex:3}
+  #stories .story-photo:hover>img,.js-motion #stories .story-photo.is-revealed:hover>img{transform:scale(1.025)}
+}
+@media(max-width:999px) {
+  #stories .story-contact{align-items:flex-start;flex-direction:column;gap:24px}
+}
+@media(max-width:699px) {
+  #stories{padding-top:56px}
+  #stories .work-heading{margin-bottom:30px}
+  #stories .story-exhibit{display:block}
+  #stories .story-card{margin-bottom:28px}
+  #stories .story-photo{height:auto;min-height:0;aspect-ratio:16/10}
+  #stories .story-caption{padding-top:12px;min-height:0}
+  #stories .story-caption h3{font-size:16px}
+  #stories .story-caption p{font-size:14px;white-space:normal}
+  #stories .story-contact{margin-top:42px;padding:30px 0 52px}
+  #stories .story-contact p{font-size:30px;max-width:11em}
+  #stories .story-contact p>span{display:block}
+}
+@media(prefers-reduced-motion:reduce) {
+  .js-motion #stories .story-photo>img,.js-motion #stories .story-photo.is-revealed>img,#stories .story-photo:hover>img{transform:none}
+}

@@ -131,30 +131,36 @@ video{display:block;width:100%;height:100%;background:black;object-fit:contain}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 
-/* Web project */
-#websites {
-  border-top:1px solid var(--edge);
-  padding:clamp(38px,4.8vw,85px) 0 clamp(50px,5.8vw,98px);
-  scroll-margin-top:20px
+/* Web projects */
+#websites{border-top:1px solid var(--edge);padding:clamp(38px,4.5vw,76px) 0 clamp(52px,5.7vw,90px);scroll-margin-top:20px}
+#websites .section-title{margin:0 0 clamp(24px,2.3vw,38px)}
+#websites .web-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.05vw,38px)}
+#websites .web-project{min-width:0;display:block;border-radius:5px}
+#websites .web-shot{display:block;background:#201f1c;position:relative;isolation:isolate;border-radius:5px;overflow:hidden;aspect-ratio:1200/674}
+#websites .web-shot:after{content:"";position:absolute;inset:0;border:1px solid rgba(255,239,211,.12);border-radius:inherit;transition:border-color .24s}
+#websites .web-shot img{width:100%;height:100%;object-fit:contain;transition:transform .42s ease}
+#websites .web-name{display:flex;align-items:center;justify-content:space-between;margin-top:clamp(15px,1.35vw,24px);gap:12px}
+#websites h3{font:600 clamp(20px,1.55vw,26px)/1.48 var(--serif);letter-spacing:.07em;margin:0;transition:color .2s}
+#websites .web-arrow{width:32px;height:32px;flex-shrink:0;display:grid;place-items:center;color:var(--warm);border:1px solid #d7b48461;border-radius:50%;transition:color .22s,background .22s}
+#websites .web-arrow svg{width:21px;height:21px;transform:rotate(-45deg)}
+#websites .web-project p{font-size:clamp(14px,1.06vw,17px);line-height:1.86;letter-spacing:.045em;color:var(--muted);margin-top:9px}
+#websites .web-project:is(:hover,:focus-visible) .web-arrow{color:#15130f;background:var(--warm)}
+#websites .web-project:is(:hover,:focus-visible) h3{color:var(--warm)}
+#websites .web-project:is(:hover,:focus-visible) .web-shot:after{border-color:#d7b484a1}
+@media(hover:hover){#websites .web-project:hover img{transform:scale(1.018)}}
+@media(max-width:960px) and (min-width:741px){
+ #websites .web-grid{gap:18px}
+ #websites .web-arrow{width:26px;height:26px}
+ #websites .web-name{gap:5px}
+ #websites h3{font-size:18px}
+ #websites .web-project p{font-size:13px;letter-spacing:.02em}
 }
-#websites .section-title{margin:0 0 clamp(23px,2.45vw,42px)}
-.web-feature{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:center}
-.web-shot{display:block;overflow:hidden;isolation:isolate;aspect-ratio:1200/674;border-radius:5px;background:#282321}
-.web-shot img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .48s ease}
-.web-description h3{font:600 clamp(24px,2.3vw,40px)/1.5 var(--serif);letter-spacing:.05em;margin:0}
-.web-description p{font:400 clamp(15px,1.1vw,18px)/2 'PingFang SC','Microsoft Yahei',system-ui,sans-serif;max-width:31em;letter-spacing:.04em;color:#c9c3b9;margin-top:14px}
-.visit{margin-top:clamp(18px,1.9vw,36px);color:var(--warm);display:inline-flex;align-items:center;gap:13px;font-size:15px;letter-spacing:.1em}
-.visit i{width:32px;height:32px;display:grid;place-items:center;border-radius:50%;border:1px solid #d7b48469;transition:color .2s,background .2s}
-.visit svg{transform:rotate(-45deg)}
-.web-feature:is(:hover,:focus-visible) .visit i{color:#15130f;background:var(--warm)}
-@media(hover:hover){.web-feature:hover img{transform:scale(1.023)}}
-@media(max-width:960px){.web-feature{gap:4vw;grid-template-columns:1.06fr 1fr}.web-description p{line-height:1.8;font-size:14px;margin-top:8px}.visit{margin-top:12px}}
 @media(max-width:740px){
  #websites{padding:32px 0 42px}
+ #websites .web-grid{grid-template-columns:1fr;gap:34px}
+ #websites .web-name{margin-top:13px}
+ #websites .web-project p{font-size:14px;margin-top:6px}
+ #websites .web-arrow{width:30px;height:30px}
  #websites .section-title{margin-bottom:20px}
- .web-feature{grid-template-columns:1fr;gap:18px}
- .web-description h3{font-size:21px}
- .web-description p{max-width:36em;line-height:1.9}
- .visit{margin-top:16px;font-size:14px}
- .visit i{width:29px;height:29px}
 }
+@media(min-width:741px) and (max-width:935px){#websites .web-project p br{display:none}}
