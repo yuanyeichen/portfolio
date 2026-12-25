@@ -5,7 +5,7 @@
   const jump = $('#jump'), loader = $('#loader'), failed = $('#failed');
   const chapters = Array.from(document.querySelectorAll('.chapter'));
   const seconds = chapters.map(c => Number(c.dataset.start));
-  const film = new URL('film/painter.mp4', document.baseURI).href;
+  const film = new URL('film/painter.mp4?v=c2d5f061a', document.baseURI).href;
   const copy = $('#copyBtn'), feedback = $('.feedback'), urlBox = $('#urlBox');
   let current = -1, pending = null, spinnerID = 0;
   function renderActive(t) {
