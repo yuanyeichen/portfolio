@@ -1,7 +1,6 @@
-# 画中来去：郭来存
+# 陈原野 · 影像作品集
 
-陈原野的影像作品集，收录人物纪录片《画中来去：郭来存》。
+- [观看人物纪录片《画中来去：郭来存》](https://yuanyeichen.github.io/portfolio/)
+- [浏览《AI 婚礼微电影》专题网页](https://yuanyeichen.github.io/portfolio/wedding-film/)
 
-[进入放映页](https://yuanyeichen.github.io/portfolio/)
-
-保留原片画面、声音和品牌标识。影片仅供作品展示，未经许可请勿转载或另作他用。
+纪录片及其剧照保留原有标识。网页为面试展示版，保留六种影片方案、制作流程和放映说明。作品仅供展示，未经许可请勿转载或另作他用。
